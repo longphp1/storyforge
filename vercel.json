@@ -1,0 +1,23 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/storyforge/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    { "source": "/storyforge/assets/:path*", "destination": "/assets/:path*" },
+    { "source": "/storyforge/registerSW.js", "destination": "/registerSW.js" },
+    { "source": "/storyforge/sw.js", "destination": "/sw.js" },
+    { "source": "/storyforge/workbox-:path*", "destination": "/workbox-:path*" },
+    { "source": "/storyforge/manifest.webmanifest", "destination": "/manifest.webmanifest" },
+    { "source": "/storyforge/icon-192.png", "destination": "/icon-192.png" },
+    { "source": "/storyforge/icon-512.png", "destination": "/icon-512.png" },
+    { "source": "/storyforge/icon.svg", "destination": "/icon.svg" },
+    { "source": "/storyforge/world-map-cangyun.svg", "destination": "/world-map-cangyun.svg" },
+    { "source": "/storyforge", "destination": "/index.html" },
+    { "source": "/storyforge/", "destination": "/index.html" },
+    { "source": "/storyforge/:path*", "destination": "/index.html" }
+  ]
+}
